@@ -1,0 +1,43 @@
+# Logs - generated files, don't need to commit
+logs/
+*.log
+
+# Docker volumes and data
+*-storage/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environment variables
+.env
+.env.local
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+tmp/
+temp/
+
+# Grafana data (auto-generated)
+grafana-data/
+
+# Prometheus data (auto-generated)
+prometheus-data/
+
+# Process IDs
+*.pid
